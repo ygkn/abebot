@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       discord.js:
-        specifier: 14.28.1
-        version: 14.28.1
+        specifier: 14.29.0
+        version: 14.29.0
     devDependencies:
       '@biomejs/biome':
         specifier: 1.9.4
@@ -84,8 +84,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@discordjs/builders@1.15.0':
-    resolution: {integrity: sha512-AifaDWTw6WUDhKBn8E6mwwoyjDAcfsYq+ZE0nKSu1dMH1NLR22D3hGkNx+ctEv8NqHEHdAZnP5REteHDmn1lkA==}
+  '@discordjs/builders@1.16.0':
+    resolution: {integrity: sha512-QxXSh9U2iXKCRaNdzQasjJ/cDIellQ0V+NkKBgs6YZ8RB+cnw08nFQXPGqDki5rN+a9uO8rERjs73mhx59RzbQ==}
     engines: {node: '>=16.11.0'}
 
   '@discordjs/collection@1.5.3':
@@ -143,8 +143,8 @@ packages:
   discord-api-types@0.38.64:
     resolution: {integrity: sha512-86cY141WU4rnn8sa0wBrfth/p3k5fIxUSu4qAMD1R0gzDWlBfDGEhxT/mk7x4HXQ0SLSp8qpuYebbP6rUgydGg==}
 
-  discord.js@14.28.1:
-    resolution: {integrity: sha512-Je5OcqgurnIUQK4vR+gQnmzOf/lNQsD6d/UkV8ZOj+bFa5zJXPyiGXlbywp2EagwshVT18y7YNQNSRd3FjYkDw==}
+  discord.js@14.29.0:
+    resolution: {integrity: sha512-zx4AikaeHwGD5wePz4h7GO9cZ4mztuolSxkTurwbTkJPcVNeTj65na/oYE8SVskGHspi4ryvQeQq/HAkXw24PA==}
     engines: {node: '>=18'}
 
   fast-deep-equal@3.1.3:
@@ -226,7 +226,7 @@ snapshots:
   '@biomejs/cli-win32-x64@1.9.4':
     optional: true
 
-  '@discordjs/builders@1.15.0':
+  '@discordjs/builders@1.16.0':
     dependencies:
       '@discordjs/formatters': 0.6.2
       '@discordjs/util': 1.2.0
@@ -300,9 +300,9 @@ snapshots:
 
   discord-api-types@0.38.64: {}
 
-  discord.js@14.28.1:
+  discord.js@14.29.0:
     dependencies:
-      '@discordjs/builders': 1.15.0
+      '@discordjs/builders': 1.16.0
       '@discordjs/collection': 1.5.3
       '@discordjs/formatters': 0.6.2
       '@discordjs/rest': 2.6.3
